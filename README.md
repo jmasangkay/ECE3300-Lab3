@@ -27,6 +27,15 @@ on the rightmost seven-segment digit.
 ### Block Diagram
 
 ### Simulation Results
+### Part 1:
+Screenshot 2026-12-02 134215.png
+Screenshot 2026-12-02 134238.png
+### Part 2:
+Screenshot 2026-12-02 134326.png
+Screenshot 2026-12-02 134350.png
+### Part 3:
+Screenshot 2026-12-02 162500.png
+Screenshot 2026-12-02 162535.png
 
 ### FPGA Demonstration
 
