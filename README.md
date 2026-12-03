@@ -25,6 +25,7 @@ value of the highest active switch is displayed
 on the rightmost seven-segment digit.
 
 ### Block Diagram
+Lab 3 Combinational Circuit Building Blocks
 
 ### Simulation Results
 ### Part 1:
