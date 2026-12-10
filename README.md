@@ -28,15 +28,25 @@ on the rightmost seven-segment digit.
 ![Part_1_Block_Diagram](https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Lab%203%20Combinational%20Circuit%20Building%20Blocks.pdf)
 
 ### Simulation Results
-### Part 1:
-Screenshot 2026-12-02 134215.png
-Screenshot 2026-12-02 134238.png
-### Part 2:
-Screenshot 2026-12-02 134326.png
-Screenshot 2026-12-02 134350.png
-### Part 3:
-Screenshot 2026-12-02 162500.png
-Screenshot 2026-12-02 162535.png
+### Simulation Results
+
+#### Part 1 - Priority Encoder
+
+![Part 1 Simulation 1](Sim_Results_Lab3/Screenshot%202026-12-02%20134215.png)
+
+![Part 1 Simulation 2](Sim_Results_Lab3/Screenshot%202026-12-02%20134238.png)
+
+#### Part 2 - Seven-Segment Display Driver
+
+![Part 2 Simulation 1](Sim_Results_Lab3/Screenshot%202026-12-02%20134326.png)
+
+![Part 2 Simulation 2](Sim_Results_Lab3/Screenshot%202026-12-02%20134350.png)
+
+#### Part 3 - Simple Calculator
+
+![Part 3 Simulation 1](Sim_Results_Lab3/Screenshot%202026-12-02%20162500.png)
+
+![Part 3 Simulation 2](Sim_Results_Lab3/Screenshot%202026-12-02%20162535.png)
 
 ### FPGA Demonstration
 
