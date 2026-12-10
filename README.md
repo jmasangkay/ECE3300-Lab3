@@ -46,7 +46,7 @@ on the rightmost seven-segment digit.
 
 ![Part 3 Simulation 1](Sim_Results_Lab3/Screenshot%202026-12-02%20162500.png)(https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Sim_Results_Lab%203/Screenshot%202026-12-02%20162500.png)
 
-![Part 3 Simulation 2](Sim_Results_Lab3/Screenshot%202026-12-02%20162535.png)()
+![Part 3 Simulation 2](Sim_Results_Lab3/Screenshot%202026-12-02%20162535.png)(https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Sim_Results_Lab%203/Screenshot%202026-12-02%20162535.png)
 
 ### FPGA Demonstration
 
