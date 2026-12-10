@@ -38,7 +38,7 @@ on the rightmost seven-segment digit.
 
 #### Part 2 - Seven-Segment Display Driver
 
-![Part 2 Simulation 1](Sim_Results_Lab3/Screenshot%202026-12-02%20134326.png)
+![Part 2 Simulation 1](Sim_Results_Lab3/Screenshot%202026-12-02%20134326.png)(https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Sim_Results_Lab%203/Screenshot%202026-12-02%20134326.png)
 
 ![Part 2 Simulation 2](Sim_Results_Lab3/Screenshot%202026-12-02%20134350.png)
 
