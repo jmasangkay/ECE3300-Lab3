@@ -24,29 +24,54 @@ A 16-to-4 priority encoder was connected to the
 value of the highest active switch is displayed
 on the rightmost seven-segment digit.
 
-### Block Diagram
-![Part_1_Block_Diagram](https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Lab%203%20Combinational%20Circuit%20Building%20Blocks.pdf)
+## Block Diagrams
 
-### Simulation Results
-### Simulation Results
+[View Lab 3 Combinational Circuit Building Blocks PDF](Lab%203%20Combinational%20Circuit%20Building%20Blocks.pdf)
 
-#### Part 1 - Priority Encoder
+The PDF contains the block diagrams for Parts 1, 2, and 3.
 
-![Part 1 Simulation 1]([Sim_Results_Lab3/Screenshot%202026-12-02%20134215.png](https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Sim_Results_Lab%203/Screenshot%202026-12-02%20134215.png))
+---
 
-![Part 1 Simulation 2](Sim_Results_Lab3/Screenshot%202026-12-02%20134238.png)(https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Sim_Results_Lab%203/Screenshot%202026-12-02%20134238.png)
+## Simulation Results
 
-#### Part 2 - Seven-Segment Display Driver
+### Part 1 - Priority Encoder
 
-![Part 2 Simulation 1](Sim_Results_Lab3/Screenshot%202026-12-02%20134326.png)(https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Sim_Results_Lab%203/Screenshot%202026-12-02%20134326.png)
+**Testbench:** `prior_encoder_test_tb.v`
 
-![Part 2 Simulation 2](Sim_Results_Lab3/Screenshot%202026-12-02%20134350.png)(https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Sim_Results_Lab%203/Screenshot%202026-12-02%20134350.png)
+![Part 1 Simulation 1](Sim_Results_Lab%203/Screenshot%202026-12-02%20134215.png)
 
-#### Part 3 - Simple Calculator
+![Part 1 Simulation 2](Sim_Results_Lab%203/Screenshot%202026-12-02%20134238.png)
 
-![Part 3 Simulation 1](Sim_Results_Lab3/Screenshot%202026-12-02%20162500.png)(https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Sim_Results_Lab%203/Screenshot%202026-12-02%20162500.png)
+---
 
-![Part 3 Simulation 2](Sim_Results_Lab3/Screenshot%202026-12-02%20162535.png)(https://github.com/jmasangkay/ECE3300-Lab3/blob/main/Sim_Results_Lab%203/Screenshot%202026-12-02%20162535.png)
+### Part 2 - Rudimentary Seven-Segment Display Driver
+
+**Testbench:** `first_sseg_driver_test_tb.v`
+
+- Total tests: 8
+- Tests passed: 8
+- Total errors: 0
+
+![Part 2 Simulation 1](Sim_Results_Lab%203/Screenshot%202026-12-02%20134326.png)
+
+![Part 2 Simulation 2](Sim_Results_Lab%203/Screenshot%202026-12-02%20134350.png)
+
+---
+
+### Part 3 - Simple Calculator
+
+**Testbench:** `simple_calc_first_sseg_tb.v`
+
+- Total tests: 32
+- Tests passed: 32
+- Total errors: 0
+
+![Part 3 Simulation 1](Sim_Results_Lab%203/Screenshot%202026-12-02%20162500.png)
+
+![Part 3 Simulation 2](Sim_Results_Lab%203/Screenshot%202026-12-02%20162535.png)
+
+——
+
 
 ### FPGA Demonstration
 
