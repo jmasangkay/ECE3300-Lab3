@@ -64,8 +64,6 @@ seven-segment converter. Switches SW0 through
 SW2 control both the displayed number and
 the location of the active digit.
 
-### Block Diagram
-
 ### Simulation Results
 
 - Total tests: 8
@@ -137,8 +135,6 @@ individually using the digit selection switches.
 | AN7 | Unused digit, displays zero |
 | LED14 | Carry-out |
 | LED15 | Overflow |
-
-### Block Diagram
 
 ### Simulation Results
 
